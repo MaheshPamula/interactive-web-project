@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Interactive Web Project</title>
+    <link rel="stylesheet" href="map.css">
+</head>
+
+<body>
+
+    <h1>Interactive Web Project</h1>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Dynamic</a>
+        <a href="#">Timer</a>
+        <a href="#">Contact Form</a>
+    </nav>
+
+    <hr>
+
+    <!-- ABOUT SECTION -->
+    <div class="section row">
+        <div>
+            <h2>About This Project</h2>
+            <p>
+                This is a sample interactive web page built using HTML and JavaScript.
+                It demonstrates DOM manipulation, form validation, and local storage.
+            </p>
+
+            <h3>Features Demonstrated:</h3>
+            <ul>
+                <li>DOM manipulation</li><br>
+                <li>Form validation</li><br>
+                <li>Event handling</li><br>
+                <li>Dynamic updates</li><br>
+                <li>Local storage</li>
+            </ul>
+        </div>
+
+        <div class="map-box">
+            <iframe id="map" src="https://www.google.com/maps?q=hyderabad&output=embed">
+            </iframe>
+            <button onclick="toggleMap()">Toggle Map</button>
+        </div>
+    </div>
+
+    <hr>
+
+    <!-- TODO + TIMER -->
+    <div class="section row">
+        <div>
+            <h2>Interactive To-Do List</h2>
+
+            <input id="taskInput" placeholder="New Task...">
+            <button onclick="addTask()">Add</button>
+
+            <ul id="taskList"></ul>
+
+            <p class="note">Tasks are saved in your browser's local storage.</p>
+            <button onclick="clearTasks()">Clear All Tasks</button>
+        </div>
+
+        <div>
+            <h2>Auto-Updating Timer</h2>
+            <p>This counter auto-updates every second:</p>
+            <h3 id="timer">Time elapsed: 00:00:00</h3>
+            <button onclick="pauseTimer()">Pause Timer</button>
+            <button onclick="resetTimer()">Reset Timer</button>
+        </div>
+    </div>
+
+    <hr>
+    <div class="c2">
+        <div class="c3">
+            <div>
+                <h2>Auto-Updating Timer</h2>
+                <p>This counter auto-updates every second:</p>
+                <h3 id="timer">Time elapsed: 00:00:00</h3>
+                <button onclick="pauseTimer()">Pause Timer</button>
+                <button onclick="resetTimer()">Reset Timer</button>
+            </div> <br><br>
+
+            <div class="map-box">
+                <img onclick="openMap()" src="./images/hyd.jpg" class="HYD">
+                <script>
+                                function openMap() {
+                                    // Address in JS format
+                                    const address = "108/43 Vijaya Lakshmi Enclave 1st Floor H No 2 PJR Enclave Rd Gangaram ICRISAT Colony Hyderabad Telangana 500050";
+
+                                    // Convert address to Google Maps URL
+                                    const mapURL =
+                                        "https://www.google.com/maps/search/?api=1&query=" +
+                                        encodeURIComponent(address);
+
+                                    // Redirect to Google Maps
+                                    window.open(mapURL, "_blank"); // opens in new tab
+                                }
+                            </script>
+
+                <button onclick="toggleMap()" >Toggle Map</button>
+            </div>
+        </div>
+
+        <!-- CONTACT FORM -->
+
+        <body>
+
+            <div class="contact-box">
+                <h2>Contact Form</h2>
+                <p class="subtitle">Send me a message:</p>
+
+                <label>Name:</label>
+                <input type="text">
+                <div class="error">Please enter your name.</div>
+
+                <label>Email:</label>
+                <input type="email">
+                <div class="error">Please enter a valid email address.</div>
+
+                <label>Password:</label>
+                <input type="password">
+                <div class="error">Password must be at least 6 characters long.</div>
+
+                <label>Message:</label>
+                <textarea></textarea>
+
+
+                <div class="checkbox-row">
+                    <input type="checkbox"> <label> Subscribe to newsletter?</label>
+                    <input type="checkbox"> <label> Yes </label> 
+                    <input type="checkbox"> <label> No </label>
+                </div>
+
+                <div class="checkbox-row">
+                    Preferred Contact:
+                    <input type="checkbox"> Email
+                    <input type="checkbox"> Phone
+                </div>
+
+                <button>Clear Data</button>
+
+            </div>
+
+    </div>
+    </div>
+    </div>
+
+    <footer>
+        © 2024 Interactive Web Project | <a href="#">user@example.com</a>
+        <br>
+        <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a>
+    </footer>
+
+    <script src="map.js"></script>
+</body>
+
+</html>

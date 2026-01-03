@@ -1,0 +1,151 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+
+h1 {
+  text-align: center;
+}
+
+nav {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+nav a {
+  margin: 0 10px;
+  color: #3b5fa1;
+}
+
+.section {
+  margin: 20px 0;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+.form{
+
+    display: grid;
+}
+
+.map-box iframe {
+  width: 550px;
+  height: 350px;
+  border: 1px solid #ccc;
+}
+
+button {
+  background: #4a6ea9;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  margin-top: 10px;
+  cursor: pointer;
+  width: 80%;
+}
+
+button:hover {
+  background: #2f4f7f;
+}
+
+.c2{
+    display: flex;
+    justify-content: space-evenly;
+    gap: 100px;
+}
+
+.c3{
+    display: grid;
+}
+
+.note {
+  background: #fff6cc;
+  padding: 10px;
+  border: 1px solid #e6d87a;
+  margin-top: 10px;
+}
+
+small {
+  color: red;
+}
+
+.success {
+  color: green;
+}
+
+.options {
+  margin: 10px 0;
+}
+
+footer {
+  text-align: center;
+  margin-top: 40px;
+}
+
+
+body {
+  font-family: Arial, sans-serif;
+  background: #ffffff;
+  padding: 30px;
+}
+
+.contact-box {
+  width: 420px;
+}
+
+h2 {
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 6px;
+  margin-top: 4px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+
+textarea {
+  height: 80px;
+  resize: vertical;
+}
+
+.error {
+  color: #c0392b;
+  font-size: 14px;
+  margin-top: 3px;
+}
+
+.checkbox-row {
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+button {
+  margin-top: 12px;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+.success {
+  margin-top: 12px;
+  color: green;
+  font-size: 14px;
+}
+
+.HYD{
+  width: 700px;
+  height: 500px;
+}
